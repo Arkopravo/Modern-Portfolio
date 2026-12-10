@@ -1,6 +1,5 @@
 import { Briefcase, Code, User } from 'lucide-react'
-import React from 'react'
-import cv from '../assets/Arkopravo_Ghosh.pdf'
+import cv from '../assets/Arkopravo Ghosh.docx'
 
 const AboutSection = () => {
   return (
